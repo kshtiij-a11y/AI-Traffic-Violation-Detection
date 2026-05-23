@@ -121,39 +121,5 @@ Libraries used for graphical user interface:
 * Tkinter
 
 
-## Contributing
-The main reason to publish something open source, is that anyone can just jump in and start contributing to my project.
-So If you'd like to contribute, please fork the repository and use a feature branch. Pull requests are warmly welcome.
 
-## Links and References
-- Project homepage: https://github.com/anmspro/Traffic-Signal-Violation-Detection-System
-- Repository: https://github.com/anmspro/Traffic-Signal-Violation-Detection-System.git
-- Issue tracker: https://github.com/anmspro/Traffic-Signal-Violation-Detection-System/issues
-- G. Ou, Y. Gao and Y. Liu, "Real TimeVehicularTrafficViolationDetectioninTrafficMonitorin gStream," in 2012 IEEE/WIC/ACM , Beijing, China , 2012.
-- X. Wang, L.-M. Meng, B. Zhang, J. Lu and K.-L.Du, "A Video-based Traffic Violation Detection System," in MEC, Shenyang, China, 2013.
-- Joseph Redmon and Ali Farhadi, "YOLOv3: An Incremental Improvement".
-- https://machinelearningmastery.com/how-to-perform-object-detection-with-yolov3-in-keras
-- In case of any help you may need from me, please contact abunomanmd.sakib@gmail.com directly without any hesitation! I will be glad to help you.
 
-## Author
-Abu Noman Md. Sakib, Pias Roy<br>
-abunomanmd.sakib@gmail.com<br>
-pias.kuet@gmail.com<br>
-Student at Department of Computer Science and Engineering<br>
-Khulna University of Engineering & Technology, Khulna<br>
-Bangladesh
-
-<b> Supervised under </b><br>
-Mahmudul Hasan Shauqi<br>
-mahmudulhasanshauqi@gmail.com<br>
-Lecturer<br>
-Dept. of Computer Science and Engineering<br>
-Khulna University of Engineering & Technology<br>
-
-## Licensing
-The code in this project is licensed under GNU GPLv3 license.
-
-## Stargazers over time
-
-![Stargazers over time](https://starchart.cc/anmspro/Traffic-Signal-Violation-Detection-System.svg)
-      
